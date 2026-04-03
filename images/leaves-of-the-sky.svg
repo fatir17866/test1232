@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="100%" height="100%" fill="#f8fbfc"/>
+  <defs>
+    <linearGradient id="g3" x1="0" x2="1">
+      <stop offset="0" stop-color="#d8b4fe"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#g3)">
+    <path d="M40 250 C140 80, 260 40, 360 200 L360 280 L40 280 Z" opacity="0.9"/>
+  </g>
+  <g fill="#06202a" font-family="Inter, sans-serif" font-weight="700">
+    <text x="28" y="46" font-size="20">Leaves of the Sky</text>
+  </g>
+</svg>

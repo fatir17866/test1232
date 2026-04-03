@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book Recommendations — User</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <div class="logo">Library Management System</div>
+        <div class="title">Hello, Reader</div>
+        <div class="sub">Pick genres you like </div>
+      </div>
+      <div class="top-bar">
+        <a class="btn ghost" href="index.html">Sign out</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Choose genres</h2>
+      <p class="muted">Select one or multiple genres — recommendations appear below.</p>
+
+      <form class="filters-area">
+        <!-- Genre checkboxes appear BEFORE .content so we can target with CSS sibling selectors -->
+        <input type="checkbox" id="g-fiction" class="genre-input">
+        <label for="g-fiction" class="genre-label">Fiction</label>
+
+        <input type="checkbox" id="g-nonfiction" class="genre-input">
+        <label for="g-nonfiction" class="genre-label">Non-Fiction</label>
+
+        <input type="checkbox" id="g-scifi" class="genre-input">
+        <label for="g-scifi" class="genre-label">Sci‑Fi</label>
+
+        <input type="checkbox" id="g-fantasy" class="genre-input">
+        <label for="g-fantasy" class="genre-label">Fantasy</label>
+
+        <input type="checkbox" id="g-romance" class="genre-input">
+        <label for="g-romance" class="genre-label">Romance</label>
+
+        <input type="checkbox" id="g-mystery" class="genre-input">
+        <label for="g-mystery" class="genre-label">Mystery</label>
+
+        <div style="height:10px"></div>
+
+        <div class="history-controls">
+          <input type="radio" name="history" id="h-none" class="history-input" checked>
+          <label for="h-none" class="history-label">No history</label>
+
+          <input type="radio" name="history" id="h-fictionlover" class="history-input">
+          <label for="h-fictionlover" class="history-label">I previously read Fiction</label>
+
+          <input type="radio" name="history" id="h-scififan" class="history-input">
+          <label for="h-scififan" class="history-label">I borrowed Sci‑Fi before</label>
+        </div>
+
+        <!-- main content (books, recommendations) must come AFTER the inputs for CSS selection to work -->
+        <div class="content">
+          <div class="books">
+            <!-- Each book has a class matching its genre; CSS makes them visible when filters are checked -->
+            <article class="book fiction">
+              <img src="images/night-garden.svg" class="cover-img" alt="The Night Garden cover">
+              <div class="meta">
+                <h3>The Night Garden</h3>
+                <p>by Aria Stone — Fiction</p>
+                <div class="badge available">Available</div>
+              </div>
+            </article>
+
+            <article class="book scifi">
+              <img src="images/orbit-of-echoes.svg" class="cover-img" alt="Orbit of Echoes cover">
+              <div class="meta">
+                <h3>Orbit of Echoes</h3>
+                <p>by J. Kwan — Sci‑Fi</p>
+                <div class="badge borrowed">Borrowed</div>
+              </div>
+            </article>
+
+            <article class="book nonfiction">
+              <img src="images/visible-patterns.svg" class="cover-img" alt="Visible Patterns cover">
+              <div class="meta">
+                <h3>Visible Patterns</h3>
+                <p>by Dr. Alonzo — Non‑Fiction</p>
+                <div class="badge available">Available</div>
+              </div>
+            </article>
+
+            <article class="book fantasy">
+              <img src="images/leaves-of-the-sky.svg" class="cover-img" alt="Leaves of the Sky cover">
+              <div class="meta">
+                <h3>Leaves of the Sky</h3>
+                <p>by Mira Sol — Fantasy</p>
+                <div class="badge available">Available</div>
+              </div>
+            </article>
+
+            <article class="book romance">
+              <img src="images/when-rivers-meet.svg" class="cover-img" alt="When Rivers Meet cover">
+              <div class="meta">
+                <h3>When Rivers Meet</h3>
+                <p>by L. Hart — Romance</p>
+                <div class="badge borrowed">Borrowed</div>
+              </div>
+            </article>
+
+            <article class="book mystery">
+              <img src="images/keys-under-snow.svg" class="cover-img" alt="Keys Under Snow cover">
+              <div class="meta">
+                <h3>Keys Under Snow</h3>
+                <p>by N. Cole — Mystery</p>
+                <div class="badge available">Available</div>
+              </div>
+            </article>
+
+            <!-- Additional books that appear as "history-based" recommendations -->
+          </div>
+
+          <div class="history-reco fictionlover card">
+            <h3>Recommended for Fiction readers</h3>
+            <div class="recommend-list">
+              <div class="book fiction">
+                <img src="images/quiet-orchard.svg" class="cover-img" alt="Quiet Orchard cover">
+                <div class="meta"><h3>Quiet Orchard</h3><p>by S. Hale</p><div class="badge available">Available</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="history-reco scififan card">
+            <h3>Recommended for Sci‑Fi fans</h3>
+            <div class="recommend-list">
+              <div class="book scifi">
+                <img src="images/signal-at-dusk.svg" class="cover-img" alt="Signal at Dusk cover">
+                <div class="meta"><h3>Signal at Dusk</h3><p>by R. Vega</p><div class="badge available">Available</div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Your Recommendations</h2>
+      <p class="muted">Books shown are based on the genres you select and history option. Try selecting a genre above.</p>
+      <div class="books" style="margin-top:12px">
+        <!-- For the demo the same books appear here — visibility controlled by the checkboxes in the previous section -->
+        <article class="book fiction">
+          <img src="images/night-garden.svg" class="cover-img" alt="The Night Garden cover">
+          <div class="meta"><h3>The Night Garden</h3><p>by Aria Stone</p><div class="badge available">Available</div></div>
+        </article>
+        <article class="book scifi">
+          <img src="images/orbit-of-echoes.svg" class="cover-img" alt="Orbit of Echoes cover">
+          <div class="meta"><h3>Orbit of Echoes</h3><p>by J. Kwan</p><div class="badge borrowed">Borrowed</div></div>
+        </article>
+        <article class="book fantasy">
+          <img src="images/leaves-of-the-sky.svg" class="cover-img" alt="Leaves of the Sky cover">
+          <div class="meta"><h3>Leaves of the Sky</h3><p>by Mira Sol</p><div class="badge available">Available</div></div>
+        </article>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

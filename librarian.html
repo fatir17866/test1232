@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Librarian Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <div class="logo">Library Management System</div>
+        <div class="title">Librarian Dashboard</div>
+        <div class="sub">Analytics: most borrowed & most recommended</div>
+      </div>
+      <div class="top-bar">
+        <a class="btn ghost" href="index.html">Sign out</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Analytics</h2>
+      <div>
+        <!-- Tab controls: radio buttons allow CSS-only tab switching -->
+        <input type="radio" id="tab-borrowed" name="tabs" class="tab-input" checked>
+        <label for="tab-borrowed" class="tab-label">Most Borrowed</label>
+
+        <input type="radio" id="tab-recommended" name="tabs" class="tab-input">
+        <label for="tab-recommended" class="tab-label">Most Recommended</label>
+
+        <div class="panels">
+          <div class="tab-panel borrowed-panel">
+            <h3>Most Borrowed Books</h3>
+            <div class="legend">Borrow count</div>
+            <div style="margin-top:12px">
+              <div class="card" style="margin-bottom:10px">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><strong>Orbit of Echoes</strong><span class="muted">38</span></div>
+                <div class="bar-wrap"><div class="bar" style="width:78%"></div></div>
+              </div>
+              <div class="card" style="margin-bottom:10px">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><strong>The Night Garden</strong><span class="muted">29</span></div>
+                <div class="bar-wrap"><div class="bar" style="width:60%"></div></div>
+              </div>
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><strong>Leaves of the Sky</strong><span class="muted">21</span></div>
+                <div class="bar-wrap"><div class="bar" style="width:44%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel recommended-panel">
+            <h3>Most Recommended</h3>
+            <div class="legend">Recommendation count</div>
+            <div style="margin-top:12px">
+              <div class="card" style="margin-bottom:10px">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><strong>Signal at Dusk</strong><span class="muted">52</span></div>
+                <div class="bar-wrap"><div class="bar" style="width:92%"></div></div>
+              </div>
+              <div class="card" style="margin-bottom:10px">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><strong>Quiet Orchard</strong><span class="muted">34</span></div>
+                <div class="bar-wrap"><div class="bar" style="width:60%"></div></div>
+              </div>
+              <div class="card">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><strong>Visible Patterns</strong><span class="muted">27</span></div>
+                <div class="bar-wrap"><div class="bar" style="width:48%"></div></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:16px">
+      <h3>Quick lists</h3>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+        <div style="flex:1;min-width:220px" class="card">
+          <strong>Top 5 Borrowed</strong>
+          <ol class="muted" style="margin-top:8px;padding-left:18px">
+            <li>Orbit of Echoes (38)</li>
+            <li>The Night Garden (29)</li>
+            <li>Leaves of the Sky (21)</li>
+            <li>When Rivers Meet (19)</li>
+            <li>Keys Under Snow (12)</li>
+          </ol>
+        </div>
+        <div style="flex:1;min-width:220px" class="card">
+          <strong>Top 5 Recommended</strong>
+          <ol class="muted" style="margin-top:8px;padding-left:18px">
+            <li>Signal at Dusk (52)</li>
+            <li>Quiet Orchard (34)</li>
+            <li>Visible Patterns (27)</li>
+            <li>Orbit of Echoes (25)</li>
+            <li>The Night Garden (20)</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

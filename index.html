@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Library Recommendations — Login</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-soft">
+  <main class="centered-container">
+    <div class="card login-card">
+      <h1 class="brand">BookWise</h1>
+      <p class="muted">Library Book Recommendation System — HTML & CSS only demo</p>
+
+      <form class="login-form" onsubmit="return false;">
+        <label class="field">
+          <span>Username</span>
+          <input type="text" placeholder="your.name" required>
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input type="password" placeholder="••••••" required>
+        </label>
+
+        <div class="role-row">
+          <label class="role">
+            <input type="radio" name="role" checked>
+            <span>User</span>
+          </label>
+          <label class="role">
+            <input type="radio" name="role">
+            <span>Librarian</span>
+          </label>
+        </div>
+
+        <div class="actions">
+          <!-- Since this is HTML/CSS only the buttons link to the static pages -->
+          <a class="btn primary" href="user.html">Sign in as User</a>
+          <a class="btn ghost" href="librarian.html">Sign in as Librarian</a>
+        </div>
+
+        <p class="footnote">This is a front-end mockup — no server or real authentication.</p>
+      </form>
+    </div>
+
+    <footer class="footer-note">Made with ❤️ — HTML & CSS only demo</footer>
+  </main>
+</body>
+</html>
